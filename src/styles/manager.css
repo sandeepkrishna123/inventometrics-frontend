@@ -1,0 +1,81 @@
+.manager-container {
+
+    min-height: 100vh;
+
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f8fafc,
+            #ffffff
+        );
+}
+
+.manager-title {
+
+    font-size: 2.5rem;
+
+    margin-bottom: 30px;
+
+    color: #0f172a;
+}
+
+.stats-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(
+                220px,
+                1fr
+            )
+        );
+
+    gap: 20px;
+}
+
+.manager-card {
+
+    background: white;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.manager-card:hover {
+
+    transform:
+        translateY(-8px);
+
+    box-shadow:
+        0 15px 40px
+        rgba(0,0,0,0.12);
+}
+
+.manager-card h2 {
+
+    color: #2563eb;
+
+    font-size: 2rem;
+}
+
+.manager-actions {
+
+    margin-top: 35px;
+
+    display: flex;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}

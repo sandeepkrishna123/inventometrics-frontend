@@ -1,0 +1,25 @@
+.audit-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+  }
+  
+  .audit-form {
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+  }
+  
+  .audit-form input,
+  .audit-form textarea {
+    padding: 10px;
+  }
+  
+  .audit-form button {
+    padding: 10px;
+    cursor: pointer;
+  }

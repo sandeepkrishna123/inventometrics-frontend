@@ -1,0 +1,34 @@
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f4f4;
+}
+
+.register-container{
+  width:400px;
+  margin:80px auto;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.register-container h2{
+  text-align:center;
+}
+
+.register-container form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.register-container input,
+.register-container select{
+  padding:12px;
+}
+
+.register-container button{
+  padding:12px;
+  cursor:pointer;
+}
